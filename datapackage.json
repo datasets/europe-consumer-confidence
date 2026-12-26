@@ -1,7 +1,7 @@
 {
   "name": "europe-consumer-confidence",
   "title": "Consumer Confidence by European Country, Monthly",
-  "description": "Hungarians cheered up abruptly in 2026, while Italians grew gloomier than at any time since 2022. Greeks are the gloomiest in Europe. Consumer confidence and economic sentiment in 33 European countries, month by month, for some since 1985.",
+  "description": "Hungarians cheered up abruptly in 2026, while consumers in most of Europe grew gloomier. Consumer confidence and economic sentiment in 32 European countries, month by month, for some since 1985.",
   "keywords": [
     "consumer confidence index",
     "consumer confidence Europe",
@@ -83,7 +83,7 @@
           {
             "name": "economic_sentiment",
             "type": "number",
-            "description": "Economic Sentiment Indicator: consumers, industry, services, shops and builders together, adjusted for the season. The long-run average of each country is about 100."
+            "description": "Economic Sentiment Indicator: consumers, industry, services, shops and builders together, adjusted for the season. The average of each country since 2000 is about 100. Blank for Malta since May 2026 and for the early years of a few others."
           }
         ]
       }
@@ -91,8 +91,8 @@
   ],
   "views": [
     {
-      "name": "hungary-italy",
-      "title": "Hungarians cheered up in 2026 while Italians lost heart",
+      "name": "hungary",
+      "title": "Hungarians cheered up in 2026 while most Europeans grew gloomier",
       "description": "Consumer confidence by month since 2015: the balance of hopeful over gloomy answers. Below zero, gloomy answers outweigh hopeful ones.",
       "resources": [
         "monthly"
@@ -139,8 +139,8 @@
             ],
             "mark": {
               "type": "line",
-              "strokeWidth": 2,
-              "color": "#b0b6c0"
+              "strokeWidth": 2.2,
+              "color": "#8a909c"
             },
             "encoding": {
               "x": {
@@ -208,125 +208,7 @@
               "color": "#6b7280",
               "align": "left",
               "dx": 5,
-              "dy": -7
-            },
-            "encoding": {
-              "x": {
-                "field": "d",
-                "type": "temporal",
-                "axis": {
-                  "title": "",
-                  "format": "%Y",
-                  "tickCount": 6,
-                  "grid": false
-                }
-              },
-              "y": {
-                "field": "v",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Balance of answers",
-                  "tickCount": 5,
-                  "format": "d"
-                },
-                "scale": {
-                  "domain": [
-                    -50,
-                    10
-                  ]
-                }
-              },
-              "text": {
-                "field": "lab",
-                "type": "nominal"
-              }
-            }
-          },
-          {
-            "transform": [
-              {
-                "filter": "datum.country_code == 'IT'"
-              },
-              {
-                "filter": "isValid(datum.consumer_confidence) && datum.consumer_confidence !== ''"
-              },
-              {
-                "calculate": "toNumber(datum.consumer_confidence)*(1)",
-                "as": "v"
-              }
-            ],
-            "mark": {
-              "type": "line",
-              "strokeWidth": 2,
-              "color": "#7d8490"
-            },
-            "encoding": {
-              "x": {
-                "field": "d",
-                "type": "temporal",
-                "axis": {
-                  "title": "",
-                  "format": "%Y",
-                  "tickCount": 6,
-                  "grid": false
-                }
-              },
-              "y": {
-                "field": "v",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Balance of answers",
-                  "tickCount": 5,
-                  "format": "d"
-                },
-                "scale": {
-                  "domain": [
-                    -50,
-                    10
-                  ]
-                }
-              },
-              "tooltip": [
-                {
-                  "field": "d",
-                  "type": "temporal",
-                  "title": "Month",
-                  "format": "%B %Y"
-                },
-                {
-                  "field": "v",
-                  "type": "quantitative",
-                  "title": "Italy",
-                  "format": ".1f"
-                }
-              ]
-            }
-          },
-          {
-            "transform": [
-              {
-                "filter": "datum.country_code == 'IT'"
-              },
-              {
-                "filter": "datum.day == datum.last"
-              },
-              {
-                "calculate": "toNumber(datum.consumer_confidence)*(1)",
-                "as": "v"
-              },
-              {
-                "calculate": "'Italy ' + replace(format(datum.v,'.0f'),'-','−')",
-                "as": "lab"
-              }
-            ],
-            "mark": {
-              "type": "text",
-              "fontSize": 13,
-              "fontWeight": 600,
-              "color": "#6b7280",
-              "align": "left",
-              "dx": 5,
-              "dy": 7
+              "dy": 0
             },
             "encoding": {
               "x": {
@@ -483,7 +365,7 @@
     },
     {
       "name": "by-country",
-      "title": "Greeks are the gloomiest consumers in Europe",
+      "title": "Greeks give the gloomiest answers of 32 European countries",
       "description": "Consumer confidence in November 2026: the balance of hopeful over gloomy answers.",
       "resources": [
         "monthly"
@@ -590,7 +472,7 @@
               },
               "color": {
                 "condition": {
-                  "test": "indexof([\"Hungary\", \"Italy\", \"European Union\"], datum.country) >= 0",
+                  "test": "indexof([\"Hungary\", \"European Union\"], datum.country) >= 0",
                   "value": "#111827"
                 },
                 "value": "#b6bcc6"

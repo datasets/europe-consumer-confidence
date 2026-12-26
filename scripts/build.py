@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Consumer confidence and economic sentiment in 33 European countries, by month, from the European Commission's
+"""Consumer confidence and economic sentiment in 32 European countries, by month, from the European Commission's
 business and consumer surveys, as published by Eurostat (tables ei_bsco_m and ei_bssi_m_r2).
 
 python3 scripts/build.py            fetch, save in archive/, build data/
