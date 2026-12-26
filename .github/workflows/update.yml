@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/build.py
-          python3 scripts/guard.py data/monthly.csv month,country_code month 110 3,economic_sentiment=5,step=8 0.02 25000
+          python3 scripts/guard.py data/monthly.csv month,country_code month 110 3,economic_sentiment=5,step=5,own=1 0.02 25000
       - uses: datasets/datapressr/.github/actions/data-gate@main
       - name: Commit and push
         run: |
