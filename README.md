@@ -5,7 +5,7 @@ Hungarian consumers cheered up abruptly in 2026, while those in most of Europe g
 - **In Hungary the balance jumped from −16 in April 2026 to −2 in May.** In July it was just above zero, for the first time since 2019. By November it had slipped to −5.
 - **In 23 of the 32 countries it was lower in November 2026 than a year earlier.** Portugal, Cyprus and North Macedonia fell by about 10 points.
 - **In Italy it fell from −17 to −25**, but a new firm took over the survey there in September, which may explain part of the drop.
-- **Greeks give the gloomiest answers**, at −51. They usually do: their average since 1985 is −40.
+- **Greeks give the gloomiest answers**, at −51. They usually do: their average since 1985 is −33.
 - **In the EU as a whole gloomy answers outweigh hopeful ones**, as they have in every month since 1985.
 
 ## Data
